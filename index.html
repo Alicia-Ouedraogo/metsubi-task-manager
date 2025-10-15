@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestionnaire de Tâches Avancé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌟 Gestionnaire de Tâches Avancé</h1>
+
+    <div class="task-form">
+      <input type="text" id="taskInput" placeholder="Nom de la tâche...">
+      <select id="prioritySelect">
+        <option value="faible">Faible</option>
+        <option value="moyenne" selected>Moyenne</option>
+        <option value="haute">Haute</option>
+      </select>
+      <input type="date" id="deadlineInput">
+      <button id="addBtn">Ajouter</button>
+    </div>
+
+    <div class="filters">
+      <button data-filter="all" class="active">Toutes</button>
+      <button data-filter="enCours">En cours</button>
+      <button data-filter="terminee">Terminées</button>
+      <button data-filter="haute">Urgentes</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
